@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "botpanel",
+  "version": "${version}",
+  "name": "Bot Panel",
+  "description": "Panel GUI i konfigurator botow (1.21.11).",
+  "authors": [
+    "Example"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.botpanel.BotPanelMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
